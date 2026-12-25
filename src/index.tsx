@@ -40,7 +40,7 @@ function App() {
       <div style={{ 
         display: 'grid', 
         gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', 
-        gap: '1.5rem' 
+        gap: '10px' 
       }}>
         {MY_PROJECTS.map((project) => (
           <ProjectCard key={project.id} {...project} />

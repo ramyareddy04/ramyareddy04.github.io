@@ -1,23 +1,41 @@
 /* text */
-h1, h2, h3 {
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  color: rgb(0, 0, 255);
-  letter-spacing: -2px;
+header h1 {
+    margin: 0;
+}
+
+h1 {
+    font-family: "Trebuchet MS Bold", sans-serif;
+    color: rgb(235, 235, 238);
+    -webkit-text-stroke: 1.5px rgb(0, 51, 153);
+    paint-order: stroke fill;
+    font-size: 45px;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-family: "Franklin Gothic", sans-serif;
 }
 
 p {
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    letter-spacing: -0.25px;
+    font-family: "Tahoma", sans-serif;
+    /* letter-spacing: -0.25px; */
+}
+
+a {
+    text-decoration: none;
+}
+a:hover {
+    background-color: rgb(8, 27, 203);
+    color: rgb(235, 235, 238);
 }
 
 /* formatting */
-body {
-    width: 75%;
-    margin: 0 auto;
-    margin-top: 5%;
-}
-
 html {
+    /* background: rgb(140, 170, 230); */
+    background-image: url('./Bliss.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     cursor: url('./arrow.cur'), default;
 }
 
@@ -25,17 +43,49 @@ html a:hover {
     cursor: url('./harrow.cur'), default;
 }
 
-footer {
+body {
+    background: rgb(230, 234, 216);
+    width: 75%;
+    margin: 0 auto;
+    margin-top: 5%;
     margin-bottom: 5%;
+    border-radius: 10px;
 }
 
+header {
+    padding: 5px 0px 5px 15px;
+    border-radius: 10px 10px 0px 0px;
+    background: rgb(140, 170, 230);
+}
+
+main {
+    padding: 0px 15px 0px 15px;
+}
+
+footer {
+    background: rgb(19, 146, 13);
+    padding: 15px;
+    border-radius: 0px 0px 10px 10px;
+}
+.footer {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Tahoma", sans-serif;
+    /* Trebuchet MS Bold */
+}
+
+footer a {
+    color: rgb(235, 235, 238);
+}
 /* project component */
 
-.project-card {
-  border: 1px solid rgb(0, 0, 208);
+.project-card {    
+  border: 2px solid rgb(8, 27, 203);
+  border-top: 25px solid rgb(8, 27, 203);
   border-radius: 10px;
   overflow: hidden;
   /* background-color: rgb(255, 0, 183); */
+  background-color: rgb(235, 235, 238);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   display: flex;
   flex-direction: column;
@@ -54,6 +104,7 @@ footer {
 }
 
 .project-title {
+  font-family: "Franklin Gothic", sans-serif;
   margin: 0 0 5px 0;
   font-size: 20px;
   color: rgb(0, 0, 0);
@@ -62,7 +113,7 @@ footer {
 .project-description {
   margin: 0 0 15px 0;
   font-size: 15px;
-  color: rgb(48, 48, 63);
+  color: rgb(128, 128, 128);
   flex-grow: 1;
 }
 
@@ -70,33 +121,22 @@ footer {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: "Tahoma", sans-serif;
   margin-bottom: 15px;
 }
 
 .tag {
-  background-color: rgb(240, 240, 255);
+  background-color: rgb(214, 223, 245);
   color: rgb(46, 46, 56);
-  font-size: 13px;
+  font-size: 15px;
   padding: 4px 9px;
-  border-radius: 100px;
+  border-radius: 7px;
 }
 
 .project-links {
   display: flex;
   gap: 5px;
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 13px;
-  border-top: 1px solid rgb(240, 240, 255);
+  font-family: "Tahoma", sans-serif;
+  font-size: 15px;
   padding-top: 10px;
-}
-
-.project-links a {
-  text-decoration: none;
-}
-
-.project-links a:hover {
-    background-color: rgb(0, 0, 255);
-    color: rgb(255, 255, 255);
-  /* text-decoration: underline; */
 }
