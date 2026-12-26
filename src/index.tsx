@@ -39,7 +39,7 @@ function App() {
     <main>
       <div style={{ 
         display: 'grid', 
-        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', 
+        gridTemplateColumns: 'repeat(auto-fit)', 
         gap: '10px' 
       }}>
         {MY_PROJECTS.map((project) => (
