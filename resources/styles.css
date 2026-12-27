@@ -1,24 +1,44 @@
 /* text */
 header h1 {
     margin: 0;
-}
-
-h1 {
     font-family: "Trebuchet MS Bold", sans-serif;
     color: rgb(235, 235, 238);
     -webkit-text-stroke: 1.5px rgb(0, 51, 153);
     paint-order: stroke fill;
     font-size: 45px;
     letter-spacing: -2px;
+
 }
 
-h2 {
+header span {
+    background: linear-gradient(rgb(73, 119, 180), rgb(142, 182, 217));
+    padding: 0px 15px 0px 15px;
+    border-radius: 15px 15px 0px 0px;
+    border-right: 1px solid rgb(235, 235, 238);
+}
+
+header span:hover {
+    background: rgb(8, 27, 203);
+    border-right: 1px solid rgba(0, 0, 0, 0);
+}
+
+main h2 {
     font-family: "Franklin Gothic", sans-serif;
 }
 
-p {
+main p {
     font-family: "Tahoma", sans-serif;
     /* letter-spacing: -0.25px; */
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Tahoma", sans-serif;
+}
+
+footer a {
+    color: rgb(235, 235, 238);
 }
 
 a {
@@ -32,7 +52,7 @@ a:hover {
 /* formatting */
 html {
     /* background: rgb(140, 170, 230); */
-    background-image: url('./Bliss.svg');
+    background-image: url('./Bliss_optimized.gif');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -44,39 +64,29 @@ html a:hover {
 }
 
 body {
-    background: rgb(230, 234, 216);
     width: 75%;
     margin: 0 auto;
-    margin-top: 5%;
-    margin-bottom: 5%;
+    margin-top: 1%;
+    /* margin-bottom: 5%; */
     border-radius: 10px;
 }
 
 header {
-    padding: 5px 0px 5px 15px;
     border-radius: 10px 10px 0px 0px;
-    background: rgb(140, 170, 230);
 }
 
 main {
-    padding: 0px 15px 0px 15px;
+    background: rgb(230, 234, 216);
+    padding: 1px 15px 0px 15px;
+    border-radius: 0px 10px 10px 10px;
 }
 
 footer {
-    background: rgb(19, 146, 13);
+    /* background: rgb(19, 146, 13); */
     padding: 15px;
     border-radius: 0px 0px 10px 10px;
 }
-.footer {
-    display: flex;
-    justify-content: space-between;
-    font-family: "Tahoma", sans-serif;
-    /* Trebuchet MS Bold */
-}
 
-footer a {
-    color: rgb(235, 235, 238);
-}
 /* project component */
 
 .project-card {    
