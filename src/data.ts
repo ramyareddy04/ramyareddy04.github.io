@@ -10,34 +10,34 @@ const MY_PROJECTS: Project[] = [
   {
     id: 2,
     title: "Anonymous Payments System",
-    description: "X",
-    tags: ["Rust"],
+    description: "Based on David Chaum's conception of eCash, I designed my own implementation of an anonymous cryptograpihc electronic cash system that can be used for payments. I use RSA blind signatures to issue digital tokens that can be verified without revealing the identity of the spender; through the use of a redb persistent key-value store the merchant handles double-spend tracking and multi-denomination keysets. I additionally use network serialization to split the different services (user, mint, and merchant) of the system. I also experiment with alternative padding such as the RSA-FSH and RSA-PSS signatures to ensure greater security, and the BDHKE method to make 33-byte compressed keys and thus smaller tokens compared to the 256-byte RSA signatures.",
+    tags: ["Rust", "redb", "sockets/HTTP"],
     pinned: true
   },
   {
     id: 3,
     title: "Paradigm AMM Challenge",
-    description: "X",
+    description: "I designed a fee strategy for an AMM that faces trades from both arbitrage bots and retail traders, achieving an average edge of overo 520. This is scored over 1000 simulations with randomized parameters to ensure that the strategy is robust to market environments. I consider the fair price of arbitrage, the trend of risk for the current market, and variables such as arrival rate, toxicity, activity, direction, and decay.",
     tags: ["Solidity", "Financial Analysis"],
-    codeUrl: "example",
-    pinned: true
+    codeUrl: "https://github.com/ramyareddy04/amm_hallenge",
+    pinned: false
   },
   {
     id: 4,
     title: "Mechanistic Interpretability of Edge-case Data",
-    description: "For CPSC 4710 (Trustworthy Deep Learning), we conducted mechanistic interpretability research on propietary LLMs when exposed to minority data; specifically, the differences in model output when given the same message in standard English versus minority dialects. We created a custom Indirect Object Identification (IOI) dataset to allow for next-token prediction benchmarking. I created a greedy graph-based algorithm to prune insignificant components of the model. We identified certain parts of the model to be commonly significant for the minority dialects, while not being important in the standard vernacular, implying there are indeed architectural differences in how minority dialects are understood by LLMs.",
+    description: "For CPSC 4710 (Trustworthy Deep Learning), we conducted mechanistic interpretability research on propietary LLMs when exposed to minority data; specifically, the differences in model response when given the same task in standard English versus minority dialects. We created a custom Indirect Object Identification (IOI) dataset to allow for next-token prediction benchmarking. I created a greedy, reverse-topological pruning strategy to remove insignificant components of the model when generating a response. We found that Kullback-Leibler (KL) divergence between the distributions produced by the standard versus minority dialects to indicate high output-level fidelity. Circuit-level analysis suggest this variation caused by minority dialects are through a shared prcessing pipeline, concentrated within the early-to-middle layers. Dialect-sensitive cues influence intermediate representations before affecting downstream task-specific predictions.",
     tags: ['Python', 'Deep Learning', 'Trustworthy AI'],
-    codeUrl: "example",
-    paperUrl: "example",
+    codeUrl: "https://github.com/ramyareddy04/ExplainableAI",
+    paperUrl: "https://github.com/ramyareddy04/ExplainableAI/blob/main/CPSC_4710___Final_Project_Report.pdf",
     pinned: true
   },
   {
     id: 5,
     title: "MajorAudit",
-    description: "As a part of Yale Computer Society, I contributed to the development of an AI-enabled degree-auditing website for Yale students. I was involved in the original wireframe design process and contribuited to technical discussions on how to best design components to keep consistency with Y/CS branding, while still offering a convenient UI/UX. I expanded the course planning page to additionally include for summer semesters and students that take gap semesters, which result in a non-continuous scheduling and previously broke the data parsing. I worked on the integration of the backend of the site with the existing Firebase backend used by the club. I conducted A/B testing to ensure that the audit was comprehensive to students of all major and certificate combinations.",
+    description: "As a member of Yale Computer Society, I developed an AI-enabled degree-auditing website for Yale students. I contributed to the original wireframe design process and to the technical discussions on how to best design components to keep consistency with Y/CS branding, while still offering an intuitive UI/UX. I expanded the course planning page to additionally include for students that do not follow the traditional continuous 8-semester schedule, such as those who attend summer school and students that take gap semesters, which result in a non-continuous scheduling and previously broke the data parsing. I worked on the integration of the backend of the site with the existing Firebase backend used by the club. I conducted A/B testing to ensure that the audit was comprehensive to students of all major and certificate combinations.",
     tags: ["TypeScript", "Python", "CSS", "JavaScript", "Firebase"],
     codeUrl: "https://github.com/YaleComputerSociety/MajorAudit",
-    pinned: false
+    pinned: true
   },
   {
     id: 6,
@@ -126,6 +126,27 @@ const MY_PROJECTS: Project[] = [
     title: "Geometric Shape Animations",
     description: "X",
     tags: ["C++"],
+    pinned: false
+  },
+  {
+    id: 18,
+    title: "Integrated Gradients",
+    description: "X",
+    tags: ["Python", "Deep Learning", "Trustworthy AI"],
+    pinned: false
+  },
+  {
+    id: 19,
+    title: "Adversarial Attacks",
+    description: "X",
+    tags: ["Python", "Deep Learning", "Trustworthy AI"],
+    pinned: false
+  },
+  {
+    id: 20,
+    title: "Federated Learning",
+    description: "X",
+    tags: ["Python", "Deep Learning", "Trustworthy AI"],
     pinned: false
   }
 ];
