@@ -9,6 +9,7 @@ interface Project {
     tags: string[]
     codeUrl?: string
     paperUrl?: string
+    pinned: boolean
 }
 
 export const ProjectCard: React.FC<Project> = ({
@@ -17,7 +18,8 @@ export const ProjectCard: React.FC<Project> = ({
     description,
     tags = [],
     codeUrl,
-    paperUrl
+    paperUrl,
+    pinned
 }) =>  {
   return (
     <div className="project-card">
