@@ -1,8 +1,8 @@
 "use client"
 
-import React from "react"
+import { useState } from "react";
 
-interface Project {
+export interface Project {
     id: number
     title: string
     description: string
@@ -21,11 +21,16 @@ export const ProjectCard: React.FC<Project> = ({
     paperUrl,
     pinned
 }) =>  {
+  const [isExpanded, setIsExpanded] = useState<boolean>(false);
+
   return (
     <div className="project-card">
       <div className="project-content">
         <h3 className="project-title">{title}</h3>
-        <p className="project-description">{description}</p>
+
+        {isExpanded && (
+          <p className="project-description">{description}</p>
+        )}
         <div className="project-tags">
           {
             tags.map((tag) => (
@@ -46,6 +51,11 @@ export const ProjectCard: React.FC<Project> = ({
             </a>
           )}
         </div>
+
+
+        <button type="button" onClick={() => setIsExpanded((prev) => !prev)} aria-expanded={isExpanded}>
+          {isExpanded ? "Show Less" : "Show More"}
+        </button>
         
       </div>
     </div>

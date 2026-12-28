@@ -118,13 +118,23 @@ footer {
 
 .project-title {
   font-family: "Franklin Gothic", sans-serif;
-  margin: 0 0 5px 0;
+  margin: 0;
   font-size: 20px;
   color: rgb(0, 0, 0);
 }
 
+button {
+  background-color: rgb(214, 223, 245);
+  color: rgb(46, 46, 56);
+  font-size: 15px;
+  padding: 4px 9px;
+  margin: 15px 0px 5px 0px;
+  border-radius: 7px;
+  border-width: 0px;
+}
+
 .project-description {
-  margin: 0 0 15px 0;
+  margin: 5px 0 10px 0;
   font-size: 15px;
   color: rgb(128, 128, 128);
   flex-grow: 1;
@@ -135,7 +145,7 @@ footer {
   flex-wrap: wrap;
   gap: 5px;
   font-family: "Tahoma", sans-serif;
-  margin-bottom: 15px;
+  margin-top: 5px;
 }
 
 .tag {
@@ -151,5 +161,5 @@ footer {
   gap: 5px;
   font-family: "Tahoma", sans-serif;
   font-size: 15px;
-  padding-top: 10px;
+  margin-top: 5px;
 }
