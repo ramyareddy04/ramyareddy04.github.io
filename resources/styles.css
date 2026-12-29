@@ -10,7 +10,7 @@ a:hover {
 
 header {
     margin: 0;
-    font-size: 45px;
+    font-size: 32px;
 }
 
 header a {
@@ -54,12 +54,12 @@ footer a {
 
 /* formatting */
 html {
-    /* background: rgb(140, 170, 230); */
     background-image: url('./Bliss_optimized.gif');
     background-size: cover;
-    background-position: center;
     background-repeat: no-repeat;
     cursor: url('./arrow.cur'), default;
+    height: 100%;
+    margin: 0;
 }
 
 html a:hover {
@@ -68,26 +68,37 @@ html a:hover {
 
 body {
     width: 75%;
-    margin: 0 auto;
-    margin-top: 1%;
-    margin-bottom: 1%;
+    margin: 1dvh auto;
     border-radius: 10px;
 }
 
+#root {
+    display: flex;
+    flex-direction: column;
+    height: 94dvh;
+    padding-bottom: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(215, 219, 201) rgb(235, 235, 238);
+}
+
 header {
+    /* height: 3dvh; */
     border-radius: 10px 10px 0px 0px;
 }
 
 main {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 0;
     background: rgb(230, 234, 216);
-    padding: 0.2px 15px 0px 15px;
+    padding: 0px 15px 0px 15px;
     border-radius: 0px 10px 10px 10px;
 }
 
 footer {
-    /* background: rgb(19, 146, 13); */
-    padding: 15px;
-    border-radius: 0px 0px 10px 10px;
+    /* height: 2dvh; */
+    padding: auto;
+    /* padding-top: 5px; */
 }
 
 /* project component */
@@ -131,6 +142,9 @@ button {
   margin: 15px 0px 5px 0px;
   border-radius: 7px;
   border-width: 0px;
+}
+button:hover {
+    cursor: url('./harrow.cur'), default;
 }
 
 .project-description {
