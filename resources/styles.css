@@ -21,18 +21,6 @@ header a {
     letter-spacing: -2px;
 }
 
-header span {
-    background: linear-gradient(rgb(73, 119, 180), rgb(142, 182, 217));
-    padding: 0px 15px 0px 15px;
-    border-radius: 15px 15px 0px 0px;
-    border-right: 1px solid rgb(235, 235, 238);
-}
-
-header span:hover {
-    background: rgb(8, 27, 203);
-    border-right: 1px solid rgba(0, 0, 0, 0);
-}
-
 main h2 {
     font-family: "Franklin Gothic", sans-serif;
 }
@@ -84,6 +72,23 @@ body {
 header {
     /* height: 3dvh; */
     border-radius: 10px 10px 0px 0px;
+}
+
+header span {
+    background: linear-gradient(rgb(73, 119, 180), rgb(142, 182, 217));
+    padding: 0px 15px 0px 15px;
+    border-radius: 15px 15px 0px 0px;
+    border-right: 1px solid rgb(235, 235, 238);
+}
+
+header span:hover {
+    background: rgb(8, 27, 203);
+    border-right: 1px solid rgba(0, 0, 0, 0);
+}
+
+header span:has(a.active) { 
+    background: rgb(8, 27, 203);
+    border-right: 1px solid rgba(0, 0, 0, 0);
 }
 
 main {
