@@ -82,7 +82,7 @@ const MY_PROJECTS: Project[] = [
     title: "EDIT Research",
     description: "X",
     tags: ["Python", "Deep Learning", "Scripting", "Linux"],
-    paperUrl: "example",
+    paperUrl: "https://proceedings.mlr.press/v194/reddy22a.html",
     pinned: false
   },
   {
@@ -90,7 +90,7 @@ const MY_PROJECTS: Project[] = [
     title: "LifeCycle",
     description: "X",
     tags: ["JavaScript", "HTML", "CSS", "Express"],
-    codeUrl: "example",
+    codeUrl: "https://github.com/MiscProjectsTJ/LifeCycle",
     pinned: false
   },
   {
@@ -124,7 +124,7 @@ const MY_PROJECTS: Project[] = [
   {
     id: 17,
     title: "Tree Balancer",
-    description: "X",
+    description: "I implemented three types of Binary Search Trees: the naive BST, the AVL Tree, and the Red-Black Tree. Trees are a significant data structure, and the BST specifically has the invariant that all nodes to the left of it are smaller while all nodes to the right of it are larger in value. When a BST is balance, it ensures that the minimum, maximum, contains, insert, and remove functions grow in logarithmic size rather than linearily. I coded the logic for a BST to maintain balance and extended the functionality to the subtypes of the AVL and Red-Black Trees, which are \"self-balacing\" BSTs.",
     tags: ["C++"],
     pinned: false
   },
@@ -149,6 +149,7 @@ const MY_PROJECTS: Project[] = [
     title: "Federated Learning",
     description: "I implemented a minimal federated averaging (FedAvg) algorithm on real data. I processed the data and split the training data into n clients. First, I evaluate a global model using the centralized testing set, which is then copied and trained on in each of the single client's local data for a set number of epochs. Parameters are then aggregated by taking the element-wise average and stored as a tensor. I iterate this process in a training loop, which performs several communication rounds. In each round, a sample of the clients is taken and a copy of the aggregated model is trained using the local data once more for a set number of epochs. Again, the models are aggregated and used as the global model for the next round. Finally, I compare the federated learning process to training on the entire centralized training set. I also experiment with independence of data and find that non-IID FedAvg performs substanially worse than IID FedAvg indicating that data distribution needs to be taken into account when attempting to reach a convergent model through federated learning.",
     tags: ["Python", "Deep Learning", "Trustworthy AI"],
+    codeUrl: "https://github.com/ramyareddy04/federated_learning",
     pinned: false
   }
 ];
