@@ -100,6 +100,43 @@ main {
     border-radius: 0px 10px 10px 10px;
 }
 
+.search-bar {
+    padding: 0px 20px 15px 0px;
+    position: relative;
+}
+
+.search-bar input {
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    border-width: 0px;
+    font-family: "Tahoma", sans-serif;
+    width: 100%;
+    font-size: 15px;
+}
+
+.search-list {
+    position: absolute;
+    margin-top: -15px;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.search-tag {
+    
+    background: rgb(214, 223, 245);
+    padding-left: 15px;
+    border: 0.5px solid rgb(8, 27, 203);
+    font-size: 15px;
+    display: none;
+}
+
+.search-bar:focus-within .search-tag {
+    display:block;
+}
+
 footer {
     /* height: 2dvh; */
     padding: auto;

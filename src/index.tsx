@@ -5,7 +5,6 @@ import NavBar from './navbar.tsx';
 import home from './home.tsx';
 import allWork from './allWork.tsx';
 
-
 function App() {
   return (
     <>
